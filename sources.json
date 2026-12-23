@@ -1,0 +1,10 @@
+{
+  "sources": [
+    { "name": "CCSH/IPTV", "url": "https://fastly.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u" },
+    { "name": "shengcp", "url": "https://shengcp.github.io/iptv-sources/o_s_cn.m3u" },
+    { "name": "zbds", "url": "https://live.zbds.top/tv/iptv4.m3u" },
+    { "name": "iptv-org-zho", "url": "https://iptv-org.github.io/iptv/languages/zho.m3u" },
+    { "name": "iptv-org-cn", "url": "https://iptv-org.github.io/iptv/countries/cn.m3u" },
+    { "name": "flycuiqh", "url": "https://fastly.jsdelivr.net/gh/flycuiqh/live-TV@main/tv.m3u" }
+  ]
+}
