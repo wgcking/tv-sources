@@ -28,9 +28,12 @@
 
 ## App 订阅
 
-App 远程订阅经 jsDelivr 加速拉取本仓库清单（国内直连 GitHub raw 不可达，Gitee raw 有内容审核拦截）：
+App 远程订阅拉取本仓库清单，三条同源出口按顺序兜底（端上按台名合并去重）：
 
-- 主线：`https://cdn.jsdelivr.net/gh/wgcking/tv-sources@main/output/live.m3u`
-- 备线：`https://jsd.onmicrosoft.cn/gh/wgcking/tv-sources@main/output/live.m3u`
+- jsDelivr 主线：`https://cdn.jsdelivr.net/gh/wgcking/tv-sources@main/output/live.m3u`
+- jsDelivr 备线：`https://jsd.onmicrosoft.cn/gh/wgcking/tv-sources@main/output/live.m3u`
+- Gitee release 附件兜底：`https://gitee.com/wgcking/tv-sources/releases/download/latest/live.m3u`
 
+> GitHub Actions 采集产出后，除提交回 GitHub 外，还经 `scripts/sync_gitee.py` 把 `live.m3u` 同步到 Gitee 固定 release（tag=v1）附件；同名附件不覆盖，脚本先删旧附件再传新附件。Gitee 私人令牌存为 Actions Secret `GITEE_TOKEN`，未配置时自动跳过 Gitee 同步。
+>
 > jsDelivr 对分支引用有 CDN 缓存（约 12 小时），清单更新后最长延迟半天刷新；端上内置基线兜底，订阅延迟不丢台。

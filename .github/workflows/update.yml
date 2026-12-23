@@ -35,3 +35,8 @@ jobs:
             git commit -m "chore: update sources $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
+      - name: Sync playlist to Gitee release attachment
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: python scripts/sync_gitee.py
