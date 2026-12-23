@@ -28,4 +28,9 @@
 
 ## App 订阅
 
-App 远程订阅拉取 `output/live.m3u` 的 raw 地址即可。
+App 远程订阅经 jsDelivr 加速拉取本仓库清单（国内直连 GitHub raw 不可达，Gitee raw 有内容审核拦截）：
+
+- 主线：`https://cdn.jsdelivr.net/gh/wgcking/tv-sources@main/output/live.m3u`
+- 备线：`https://jsd.onmicrosoft.cn/gh/wgcking/tv-sources@main/output/live.m3u`
+
+> jsDelivr 对分支引用有 CDN 缓存（约 12 小时），清单更新后最长延迟半天刷新；端上内置基线兜底，订阅延迟不丢台。
