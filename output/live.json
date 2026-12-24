@@ -921,13 +921,6 @@
       ]
     },
     {
-      "name": "海绵宝宝",
-      "region": "儿童频道",
-      "urls": [
-        "https://live.metshop.top/douyu/3949681"
-      ]
-    },
-    {
       "name": "熊出没之探险日记S1-国漫",
       "region": "儿童频道",
       "urls": [
@@ -1021,14 +1014,11 @@
       ]
     },
     {
-      "name": "安徽卫视",
+      "name": "山西卫视",
       "region": "卫视",
       "urls": [
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001346/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000009954/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009954&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001298/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://dbiptv.sn.chinamobile.com/TVOD/88888890/224/3221226196/index.m3u8",
-        "http://dbiptv.sn.chinamobile.com/TVOD/88888890/224/3221226203/index.m3u8"
+        "http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true",
+        "http://80ec27bff7f9ae80b961481da488e302.livehwc3.cn/liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d04ce01474da4193c8863ea281ec4759"
       ]
     },
     {
@@ -1036,6 +1026,13 @@
       "region": "卫视",
       "urls": [
         "http://zteres.sn.chinamobile.com:6060/000000001000/5000000011000031118/1.m3u8?channel-id=bestzb&Contentid=5000000011000031118&livemode=1&stbId=3"
+      ]
+    },
+    {
+      "name": "江西卫视",
+      "region": "卫视",
+      "urls": [
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000268001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268001&livemode=1&stbId=3"
       ]
     },
     {
@@ -1203,6 +1200,17 @@
       ]
     },
     {
+      "name": "安徽卫视",
+      "region": "卫视频道",
+      "urls": [
+        "http://gmxw.7766.org:808/hls/40/index.m3u8",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001346/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000009954/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009954&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001298/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://dbiptv.sn.chinamobile.com/TVOD/88888890/224/3221226196/index.m3u8"
+      ]
+    },
+    {
       "name": "山东卫视",
       "region": "卫视频道",
       "urls": [
@@ -1210,15 +1218,6 @@
         "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000016568/1.m3u8?channel-id=ystenlive&Contentid=1000000001000016568&livemode=1&stbId=3",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001341/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://dbiptv.sn.chinamobile.com/TVOD/88888890/224/3221226209/index.m3u8"
-      ]
-    },
-    {
-      "name": "山西卫视",
-      "region": "卫视频道",
-      "urls": [
-        "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-        "http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true",
-        "http://80ec27bff7f9ae80b961481da488e302.livehwc3.cn/liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d04ce01474da4193c8863ea281ec4759"
       ]
     },
     {
@@ -1252,14 +1251,6 @@
       ]
     },
     {
-      "name": "江西卫视",
-      "region": "卫视频道",
-      "urls": [
-        "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000268001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268001&livemode=1&stbId=3"
-      ]
-    },
-    {
       "name": "河南卫视",
       "region": "卫视频道",
       "urls": [
@@ -1273,7 +1264,7 @@
       "urls": [
         "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
         "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
+        "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001345/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000009806/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009806&livemode=1&stbId=3"
       ]
@@ -1311,13 +1302,6 @@
       "urls": [
         "http://183.11.239.36:808/hls/119/index.m3u8",
         "http://zteres.sn.chinamobile.com:6060/000000001000/5000000011000031121/1.m3u8?channel-id=bestzb&Contentid=5000000011000031121&livemode=1&stbId=3"
-      ]
-    },
-    {
-      "name": "西藏卫视",
-      "region": "卫视频道",
-      "urls": [
-        "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -1874,7 +1858,7 @@
       "name": "云和新闻综合",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
       ]
     },
     {
@@ -2050,23 +2034,21 @@
       "name": "浙江经济生活",
       "region": "地方频道",
       "urls": [
-        "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+        "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8"
       ]
     },
     {
       "name": "浙江经视",
       "region": "地方频道",
       "urls": [
-        "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
       ]
     },
     {
       "name": "浙江钱江都市",
       "region": "地方频道",
       "urls": [
-        "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
       ]
     },
     {
@@ -2161,13 +2143,6 @@
       ]
     },
     {
-      "name": "长影频道",
-      "region": "地方频道",
-      "urls": [
-        "http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8"
-      ]
-    },
-    {
       "name": "青田电视台",
       "region": "地方频道",
       "urls": [
@@ -2192,7 +2167,7 @@
       "name": "龙游生活娱乐",
       "region": "地方频道",
       "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
       ]
     },
     {
@@ -2239,21 +2214,21 @@
       ]
     },
     {
-      "name": "CCTV12",
-      "region": "央视",
-      "urls": [
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001289/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000022586/1.m3u8?channel-id=wasusyt&Contentid=6000000001000022586&livemode=1&stbId=3",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001289/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
-      ]
-    },
-    {
       "name": "CCTV14",
       "region": "央视",
       "urls": [
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001292/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000013647/1.m3u8?channel-id=wasusyt&Contentid=6000000001000013647&livemode=1&stbId=3",
         "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001292/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+      ]
+    },
+    {
+      "name": "CCTV15",
+      "region": "央视",
+      "urls": [
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000005000265014/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265014&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
       ]
     },
     {
@@ -2294,6 +2269,17 @@
       ]
     },
     {
+      "name": "CCTV5",
+      "region": "央视",
+      "urls": [
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000003000030177/1.m3u8?channel-id=ystenlive&Contentid=1000000003000030177&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000018504/1.m3u8?channel-id=ystenlive&Contentid=1000000001000018504&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001334/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+      ]
+    },
+    {
       "name": "CCTV6",
       "region": "央视",
       "urls": [
@@ -2310,15 +2296,6 @@
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001291/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000009055/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009055&livemode=1&stbId=3",
         "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001291/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
-      ]
-    },
-    {
-      "name": "CCTV8",
-      "region": "央视",
-      "urls": [
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
       ]
     },
     {
@@ -2367,6 +2344,16 @@
       ]
     },
     {
+      "name": "CCTV12",
+      "region": "央视频道",
+      "urls": [
+        "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001289/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000022586/1.m3u8?channel-id=wasusyt&Contentid=6000000001000022586&livemode=1&stbId=3",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001289/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+      ]
+    },
+    {
       "name": "CCTV13",
       "region": "央视频道",
       "urls": [
@@ -2377,24 +2364,13 @@
       ]
     },
     {
-      "name": "CCTV15",
+      "name": "CCTV8",
       "region": "央视频道",
       "urls": [
-        "http://gmxw.7766.org:808/hls/102/index.m3u8",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000005000265014/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265014&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
-      ]
-    },
-    {
-      "name": "CCTV5",
-      "region": "央视频道",
-      "urls": [
-        "http://gmxw.7766.org:808/hls/93/index.m3u8",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000003000030177/1.m3u8?channel-id=ystenlive&Contentid=1000000003000030177&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000018504/1.m3u8?channel-id=ystenlive&Contentid=1000000001000018504&livemode=1&stbId=3"
+        "http://gmxw.7766.org:808/hls/96/index.m3u8",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
       ]
     },
     {
@@ -2414,13 +2390,6 @@
         "http://by4.nty.tv189.cn/live/tm-yszgjy4-4000k.m3u8",
         "http://183.11.239.36:808/hls/79/index.m3u8",
         "http://xch819.cn:7788/923287339"
-      ]
-    },
-    {
-      "name": "CGTN",
-      "region": "央视频道",
-      "urls": [
-        "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
       ]
     },
     {
@@ -4269,7 +4238,7 @@
       "region": "未分组",
       "urls": [
         "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?"
       ]
     },
     {
@@ -5292,7 +5261,8 @@
         "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
         "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?",
         "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
-        "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
+        "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+        "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -5386,7 +5356,8 @@
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=",
         "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
-        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
       ]
     },
     {
@@ -5417,8 +5388,7 @@
       "region": "浙江频道",
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?",
-        "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?fbl=",
-        "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?fbl="
       ]
     },
     {
@@ -5746,7 +5716,7 @@
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?",
         "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed"
       ]
     },
     {
@@ -8395,13 +8365,6 @@
       "region": "纪录频道",
       "urls": [
         "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild"
-      ]
-    },
-    {
-      "name": "玛纳斯",
-      "region": "纪录频道",
-      "urls": [
-        "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd"
       ]
     },
     {
