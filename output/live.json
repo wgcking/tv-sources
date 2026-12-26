@@ -1352,6 +1352,7 @@
       "urls": [
         "http://183.11.239.36:808/hls/44/index.m3u8",
         "http://183.129.255.66:8480/hls/44/index.m3u8",
+        "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000268001/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268001&livemode=1&stbId=3"
       ]
     },
@@ -1381,7 +1382,7 @@
         "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
         "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8",
         "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001345/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+        "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8"
       ]
     },
     {
@@ -1439,7 +1440,8 @@
       "region": "卫视频道",
       "urls": [
         "http://183.11.239.36:808/hls/64/index.m3u8",
-        "http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -2057,14 +2059,14 @@
       "name": "余姚综合",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?"
       ]
     },
     {
       "name": "余杭未来E",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8"
       ]
     },
     {
@@ -2170,7 +2172,7 @@
       "name": "庆元综合",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?"
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
       ]
     },
     {
@@ -2230,6 +2232,13 @@
       ]
     },
     {
+      "name": "朝天综合",
+      "region": "地方频道",
+      "urls": [
+        "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8"
+      ]
+    },
+    {
       "name": "永嘉新闻综合",
       "region": "地方频道",
       "urls": [
@@ -2244,6 +2253,13 @@
       ]
     },
     {
+      "name": "沐川综合",
+      "region": "地方频道",
+      "urls": [
+        "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd"
+      ]
+    },
+    {
       "name": "浙江经济生活",
       "region": "地方频道",
       "urls": [
@@ -2254,7 +2270,7 @@
       "name": "浙江经视",
       "region": "地方频道",
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+        "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8"
       ]
     },
     {
@@ -2268,7 +2284,7 @@
       "name": "浙江钱江都市",
       "region": "地方频道",
       "urls": [
-        "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
       ]
     },
     {
@@ -2293,6 +2309,13 @@
       ]
     },
     {
+      "name": "甘孜综合",
+      "region": "地方频道",
+      "urls": [
+        "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv"
+      ]
+    },
+    {
       "name": "番禺综合",
       "region": "地方频道",
       "urls": [
@@ -2300,10 +2323,17 @@
       ]
     },
     {
-      "name": "睢宁综合",
+      "name": "绍兴公共",
       "region": "地方频道",
       "urls": [
-        "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8"
+        "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8"
+      ]
+    },
+    {
+      "name": "绍兴电视台公共",
+      "region": "地方频道",
+      "urls": [
+        "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
       ]
     },
     {
@@ -2317,7 +2347,7 @@
       "name": "缙云综合",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?"
+        "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -2331,14 +2361,14 @@
       "name": "荥阳综合",
       "region": "地方频道",
       "urls": [
-        "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8"
+        "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend"
       ]
     },
     {
       "name": "萧山生活",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?"
+        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed"
       ]
     },
     {
@@ -2352,7 +2382,14 @@
       "name": "诸暨新闻综合",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed"
+        "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8"
+      ]
+    },
+    {
+      "name": "象山新闻综合",
+      "region": "地方频道",
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
       ]
     },
     {
@@ -2367,6 +2404,13 @@
       "region": "地方频道",
       "urls": [
         "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8"
+      ]
+    },
+    {
+      "name": "邯郸公共频道",
+      "region": "地方频道",
+      "urls": [
+        "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8"
       ]
     },
     {
@@ -2415,7 +2459,7 @@
       "name": "龙游生活娱乐",
       "region": "地方频道",
       "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
       ]
     },
     {
@@ -2525,15 +2569,6 @@
       ]
     },
     {
-      "name": "CCTV8",
-      "region": "央视",
-      "urls": [
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
-      ]
-    },
-    {
       "name": "CCTV9",
       "region": "央视",
       "urls": [
@@ -2602,6 +2637,7 @@
       "region": "央视频道",
       "urls": [
         "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
+        "http://gmxw.7766.org:808/hls/169/index.m3u8",
         "http://zteres.sn.chinamobile.com:6060/000000001000/5000000008000023254/1.m3u8?channel-id=bestzb&Contentid=5000000008000023254&livemode=1&stbId=3",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
@@ -2638,6 +2674,16 @@
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001859/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001859/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+      ]
+    },
+    {
+      "name": "CCTV8",
+      "region": "央视频道",
+      "urls": [
+        "http://gmxw.7766.org:808/hls/96/index.m3u8",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
       ]
     },
     {
@@ -3895,8 +3941,7 @@
       "name": "余姚姚江文化",
       "region": "未分组",
       "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
-        "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed"
+        "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8"
       ]
     },
     {
@@ -4380,7 +4425,8 @@
       "name": "武进生活",
       "region": "未分组",
       "urls": [
-        "https://live.wjyanghu.com/live/CH2.m3u8"
+        "https://live.wjyanghu.com/live/CH2.m3u8",
+        "http://live.wjyanghu.com/live/CH2.m3u8"
       ]
     },
     {
@@ -4507,7 +4553,7 @@
       "region": "未分组",
       "urls": [
         "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?"
+        "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
       ]
     },
     {
@@ -4530,6 +4576,7 @@
       "region": "未分组",
       "urls": [
         "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv",
+        "http://gmxw.7766.org:808/hls/45/index.m3u8",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001342/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000002116/1.m3u8?channel-id=wasusyt&Contentid=6000000001000002116&livemode=1&stbId=3"
       ]
@@ -5575,7 +5622,7 @@
       "region": "浙江频道",
       "urls": [
         "http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251",
-        "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8"
       ]
     },
     {
@@ -5810,8 +5857,7 @@
       "name": "象山综合",
       "region": "浙江频道",
       "urls": [
-        "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39",
-        "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
+        "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39"
       ]
     },
     {
@@ -7511,6 +7557,13 @@
       ]
     },
     {
+      "name": "射雕英雄传",
+      "region": "电影频道",
+      "urls": [
+        "https://live.metshop.top/huya/23824164"
+      ]
+    },
+    {
       "name": "强森电影",
       "region": "电影频道",
       "urls": [
@@ -7957,7 +8010,8 @@
         "http://live.ottiptv.cc/huya/20432237",
         "https://lbds.us.ci/29465849",
         "http://alist.xicp.fun:35455/yy/1356043643",
-        "https://live.metshop.top/yy/1356043643"
+        "https://live.metshop.top/yy/1356043643",
+        "https://live.metshop.top/huya/29465849"
       ]
     },
     {
@@ -8495,13 +8549,6 @@
       "region": "陕西频道",
       "urls": [
         "http://www.ikerobot.com:1234/956909358"
-      ]
-    },
-    {
-      "name": "AMC音乐",
-      "region": "音乐频道",
-      "urls": [
-        "https://AMChls.wns.live/hls/stream.m3u8"
       ]
     },
     {
