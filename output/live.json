@@ -365,6 +365,13 @@
       ]
     },
     {
+      "name": "Harbin Lifestyle Channel",
+      "region": "Lifestyle",
+      "urls": [
+        "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8"
+      ]
+    },
+    {
       "name": "Hunan Womens Channel",
       "region": "Lifestyle",
       "urls": [
@@ -940,16 +947,14 @@
       "urls": [
         "https://cdn15.163189.xyz/163189/wxty",
         "http://live.xmcdn.com/live/57/64.m3u8",
-        "http://api2.52tb.xyz/info?id=375&token=20230120rdbtgv",
-        "http://180.165.12.42:50001/tsfile/live/0001_41.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://api2.52tb.xyz/info?id=375&token=20230120rdbtgv"
       ]
     },
     {
       "name": "劲爆体育",
       "region": "体育频道",
       "urls": [
-        "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8",
-        "http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8"
       ]
     },
     {
@@ -994,6 +999,20 @@
       "urls": [
         "http://vapi.91kds.cc/live1/hitv.m3u8?id=hiqs&apiKey=2079b631b519ec17da0bc09844eb8419",
         "http://hainan.lbds.us.ci/?id=7"
+      ]
+    },
+    {
+      "name": "熊出没之探险日记S1-国漫",
+      "region": "儿童频道",
+      "urls": [
+        "https://lunbo.ottiptv.cc/yy/1354930977"
+      ]
+    },
+    {
+      "name": "萌鸡小队S1-国漫",
+      "region": "儿童频道",
+      "urls": [
+        "https://lunbo.ottiptv.cc/yy/1382736904"
       ]
     },
     {
@@ -1051,7 +1070,8 @@
       "region": "内蒙频道",
       "urls": [
         "http://api3.52tb.xyz/info?id=782&token=20221127jxwhhemby",
-        "http://api2.52tb.xyz/info?id=782&token=20230218qkyjia"
+        "http://api2.52tb.xyz/info?id=782&token=20230218qkyjia",
+        "http://8.138.7.223/so/tool/live/20261205081408_00005.m3u8"
       ]
     },
     {
@@ -1375,7 +1395,7 @@
         "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
         "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8",
         "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001345/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
       ]
     },
     {
@@ -1541,7 +1561,8 @@
       "region": "吉林频道",
       "urls": [
         "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-        "http://srs.iyb983.cn/video/ybtv1/index.m3u8"
+        "http://srs.iyb983.cn/video/ybtv1/index.m3u8",
+        "https://srs.iyb983.cn/video/ybtv1/index.m3u8"
       ]
     },
     {
@@ -1554,10 +1575,10 @@
       ]
     },
     {
-      "name": "延边朝鲜语综合",
+      "name": "延边汉语综合",
       "region": "吉林频道",
       "urls": [
-        "https://srs.iyb983.cn/video/ybtv1/index.m3u8"
+        "http://srs.iyb983.cn/video/ybtv2/index.m3u8"
       ]
     },
     {
@@ -2013,13 +2034,6 @@
       ]
     },
     {
-      "name": "上虞文化影院",
-      "region": "地方频道",
-      "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
-      ]
-    },
-    {
       "name": "上虞新商都",
       "region": "地方频道",
       "urls": [
@@ -2072,7 +2086,7 @@
       "name": "余姚综合",
       "region": "地方频道",
       "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -2179,13 +2193,6 @@
       "region": "地方频道",
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl="
-      ]
-    },
-    {
-      "name": "庆元综合",
-      "region": "地方频道",
-      "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?"
       ]
     },
     {
@@ -2317,13 +2324,6 @@
       ]
     },
     {
-      "name": "滦平新闻",
-      "region": "地方频道",
-      "urls": [
-        "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8"
-      ]
-    },
-    {
       "name": "甘孜综合",
       "region": "地方频道",
       "urls": [
@@ -2359,13 +2359,6 @@
       ]
     },
     {
-      "name": "缙云综合",
-      "region": "地方频道",
-      "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?"
-      ]
-    },
-    {
       "name": "苍南新闻综合",
       "region": "地方频道",
       "urls": [
@@ -2383,7 +2376,7 @@
       "name": "萧山生活",
       "region": "地方频道",
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?"
       ]
     },
     {
@@ -2506,8 +2499,7 @@
       "name": "滨海综艺",
       "region": "天津频道",
       "urls": [
-        "http://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8",
-        "https://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8"
+        "http://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8"
       ]
     },
     {
@@ -2584,15 +2576,6 @@
       ]
     },
     {
-      "name": "CCTV8",
-      "region": "央视",
-      "urls": [
-        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
-        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
-        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
-      ]
-    },
-    {
       "name": "CCTV9",
       "region": "央视",
       "urls": [
@@ -2661,6 +2644,7 @@
       "region": "央视频道",
       "urls": [
         "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
+        "http://gmxw.7766.org:808/hls/169/index.m3u8",
         "http://zteres.sn.chinamobile.com:6060/000000001000/5000000008000023254/1.m3u8?channel-id=bestzb&Contentid=5000000008000023254&livemode=1&stbId=3",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
@@ -2700,6 +2684,16 @@
       ]
     },
     {
+      "name": "CCTV8",
+      "region": "央视频道",
+      "urls": [
+        "http://gmxw.7766.org:808/hls/96/index.m3u8",
+        "http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000031433/1.m3u8?channel-id=ystenlive&Contentid=1000000001000031433&livemode=1&stbId=3",
+        "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
+        "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com"
+      ]
+    },
+    {
       "name": "CETV1",
       "region": "央视频道",
       "urls": [
@@ -2727,8 +2721,7 @@
         "http://139.155.176.95:1905/923287339",
         "http://183.11.239.36:808/hls/79/index.m3u8",
         "http://by4.nty.tv189.cn/live/tm-yszgjy4-4000k.m3u8",
-        "http://xch819.cn:7788/923287339",
-        "http://116.52.173.166:1234/923287339"
+        "http://xch819.cn:7788/923287339"
       ]
     },
     {
@@ -2929,7 +2922,8 @@
       "name": "广德生活",
       "region": "安徽频道",
       "urls": [
-        "https://live.gdtv.ah.cn/live/newsTV.m3u8"
+        "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+        "http://live.gdtv.ah.cn/live/newsTV.m3u8"
       ]
     },
     {
@@ -2968,6 +2962,13 @@
       "region": "安徽频道",
       "urls": [
         "https://xhmm-new-live.media.xinhuamm.net/liveNoRecord/a42bf9ee9c224a44a393aafc33990c78_111ae5a842ff4b32ab277ed1d9e216c5.m3u8?auth_key=2017017629-3866c768f70a4b47a2352f7b746e7bc1-0-1470ba4cbd641cbe479da8838d3396da"
+      ]
+    },
+    {
+      "name": "霍山综合",
+      "region": "安徽频道",
+      "urls": [
+        "https://wyflv.ahwanyun.cn/applivehuoshan/06164.m3u8?auth_key=6001781592194-0-0-78d087fcbd6d34ec5c69f81fa2734d54"
       ]
     },
     {
@@ -3010,8 +3011,7 @@
         "http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://139.155.176.95:1905/609154353",
         "http://183.11.239.36:808/hls/72/index.m3u8",
-        "http://xch819.cn:7788/609154353",
-        "http://112.99.193.34:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://xch819.cn:7788/609154353"
       ]
     },
     {
@@ -3095,10 +3095,18 @@
       ]
     },
     {
+      "name": "屯留综合",
+      "region": "山西频道",
+      "urls": [
+        "https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8"
+      ]
+    },
+    {
       "name": "山西影视",
       "region": "山西频道",
       "urls": [
         "http://113.26.251.182:8009/hls/21/index.m3u8",
+        "http://8.138.7.223/so/tool/live/20261205081408_00020.m3u8",
         "http://liveflash.sxrtv.com/live/sxfilm.m3u8?sub_m3u8=true&edge_slice=true"
       ]
     },
@@ -3114,7 +3122,8 @@
       "region": "山西频道",
       "urls": [
         "http://113.26.251.182:8009/hls/22/index.m3u8",
-        "http://api2.52tb.xyz/info?id=642&token=20230405tndmhg"
+        "http://api2.52tb.xyz/info?id=642&token=20230405tndmhg",
+        "http://8.138.7.223/so/tool/live/20261205081408_00021.m3u8"
       ]
     },
     {
@@ -3259,7 +3268,7 @@
       "region": "广东频道",
       "urls": [
         "http://116.77.33.98:44330/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1"
+        "http://8.138.7.223/so/tool/live/20261205082215_00006.m3u8"
       ]
     },
     {
@@ -3390,7 +3399,8 @@
       "urls": [
         "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
         "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
-        "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd"
+        "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd",
+        "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd"
       ]
     },
     {
@@ -4434,8 +4444,7 @@
       "name": "武进生活",
       "region": "未分组",
       "urls": [
-        "https://live.wjyanghu.com/live/CH2.m3u8",
-        "http://live.wjyanghu.com/live/CH2.m3u8"
+        "https://live.wjyanghu.com/live/CH2.m3u8"
       ]
     },
     {
@@ -4562,7 +4571,7 @@
       "region": "未分组",
       "urls": [
         "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?"
+        "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8"
       ]
     },
     {
@@ -4585,6 +4594,7 @@
       "region": "未分组",
       "urls": [
         "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv",
+        "http://gmxw.7766.org:808/hls/45/index.m3u8",
         "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001342/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
         "http://zteres.sn.chinamobile.com:6060/000000001000/6000000001000002116/1.m3u8?channel-id=wasusyt&Contentid=6000000001000002116&livemode=1&stbId=3"
       ]
@@ -5152,8 +5162,7 @@
         "http://stream.thmz.com/wxtv3/sd/live.m3u8?zjiangsd",
         "http://stream.thmz.com/wxtv3/sd/live.m3u8?_upt=978cd8731706199708",
         "http://stream.thmz.com/wxtv3/playlist.m3u8",
-        "http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=1758133b1706166861",
-        "http://8.138.7.223/so/tool/live/20261205081440_00018.m3u8"
+        "http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=1758133b1706166861"
       ]
     },
     {
@@ -5185,8 +5194,7 @@
       "region": "江苏频道",
       "urls": [
         "http://139.155.176.95:1905/639731826",
-        "http://xch819.cn:7788/639731826",
-        "http://www.ikerobot.com:1234/639731826"
+        "http://xch819.cn:7788/639731826"
       ]
     },
     {
@@ -5230,7 +5238,8 @@
         "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
         "http://139.155.176.95:1905/639731952",
         "http://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8",
-        "http://36.137.190.15:5021/live_hls/1/playlist.m3u8"
+        "http://36.137.190.15:5021/live_hls/1/playlist.m3u8",
+        "http://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
       ]
     },
     {
@@ -5238,14 +5247,16 @@
       "region": "江苏频道",
       "urls": [
         "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
-        "http://36.137.190.15:5021/live_hls/4/playlist.m3u8"
+        "http://36.137.190.15:5021/live_hls/4/playlist.m3u8",
+        "http://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
       ]
     },
     {
       "name": "苏州电影娱乐",
       "region": "江苏频道",
       "urls": [
-        "https://live-auth.51kandianshi.com/szgd/csztv4.m3u8"
+        "https://live-auth.51kandianshi.com/szgd/csztv4.m3u8",
+        "http://live-auth.51kandianshi.com/szgd/csztv4.m3u8"
       ]
     },
     {
@@ -5319,8 +5330,7 @@
       "name": "江西经济生活",
       "region": "江西频道",
       "urls": [
-        "http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://8.138.7.223/so/tool/live/20261205081826_00030.m3u8"
+        "http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -5471,8 +5481,7 @@
       "name": "河南民生",
       "region": "河南频道",
       "urls": [
-        "http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://103.38.82.178:5006/hntv-146"
+        "http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -5480,7 +5489,8 @@
       "region": "河南频道",
       "urls": [
         "http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8"
+        "http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8",
+        "http://8.138.7.223/so/tool/live/20261205081545_00021.m3u8"
       ]
     },
     {
@@ -5489,6 +5499,14 @@
       "urls": [
         "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8",
         "http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8"
+      ]
+    },
+    {
+      "name": "上虞文化影院",
+      "region": "浙江频道",
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8zzhed",
+        "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
       ]
     },
     {
@@ -5504,13 +5522,6 @@
       "urls": [
         "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
         "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8?"
-      ]
-    },
-    {
-      "name": "丽水新闻",
-      "region": "浙江频道",
-      "urls": [
-        "https://ali-xwl.cztv.com/live/lishuids.m3u8"
       ]
     },
     {
@@ -5545,8 +5556,7 @@
       "region": "浙江频道",
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
-        "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-        "http://8.138.7.223/so/tool/live/20261107125831_00008.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
       ]
     },
     {
@@ -5555,6 +5565,14 @@
       "urls": [
         "http://8.138.7.223/so/tool/live/20261107125831_00006.m3u8",
         "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8"
+      ]
+    },
+    {
+      "name": "庆元综合",
+      "region": "浙江频道",
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed[浙江]洞头综合频道",
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?"
       ]
     },
     {
@@ -5600,13 +5618,6 @@
       ]
     },
     {
-      "name": "桐庐综合",
-      "region": "浙江频道",
-      "urls": [
-        "https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw"
-      ]
-    },
-    {
       "name": "武义新闻综合",
       "region": "浙江频道",
       "urls": [
@@ -5620,7 +5631,8 @@
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
         "https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14",
-        "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?"
+        "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed",
+        "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8"
       ]
     },
     {
@@ -5809,14 +5821,7 @@
         "https://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
         "https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8",
         "https://ali-xwl.cztv.com/live/huzhouds.m3u8",
-        "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
-      ]
-    },
-    {
-      "name": "绍兴文化影视",
-      "region": "浙江频道",
-      "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8zzhed"
+        "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&fbl="
       ]
     },
     {
@@ -5825,6 +5830,14 @@
       "urls": [
         "https://ali-xwl.cztv.com/live/shaoxingds.m3u8",
         "https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8"
+      ]
+    },
+    {
+      "name": "缙云综合",
+      "region": "浙江频道",
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed\"",
+        "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -6079,8 +6092,7 @@
         "https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8",
         "http://iptv12k.com:35461/live/test167/12345/1256.m3u8",
         "http://iptv12k.com:35461/live/8032022060101/452381/1256.m3u8",
-        "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-emovie",
-        "http://45.192.97.170:8880/play/153416.m3u8"
+        "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-emovie"
       ]
     },
     {
@@ -6608,8 +6620,7 @@
         "https://8.fast.hidns.vip/163189/lhjd",
         "https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8",
         "http://cdn8.163189.xyz/163189/lhjd",
-        "http://70.39.201.210/gatt/?id=gat%3A%3Altv-classic",
-        "http://8.fast.hidns.vip/163189/lhjd"
+        "http://70.39.201.210/gatt/?id=gat%3A%3Altv-classic"
       ]
     },
     {
@@ -6642,8 +6653,7 @@
       "name": "湖北垄上",
       "region": "湖北频道",
       "urls": [
-        "http://103.38.82.178:5006/proxy/hbtv-438.m3u8",
-        "http://8.138.7.223/so/tool/live/20261205081545_00011.m3u8"
+        "http://103.38.82.178:5006/proxy/hbtv-438.m3u8"
       ]
     },
     {
@@ -6715,7 +6725,7 @@
       "urls": [
         "http://8.138.7.223/so/tool/live/20261205082325_00027.m3u8",
         "http://phonehw.qing.mgtv.com/nn_live/nn_x64/dWlwPTEwMy4zOS4yMjYuMTAwJnFpZD0mY2RuZXhfaWQ9aHdfcGhvbmUmcz0zYTExOGIwNDMyM2Y3Y2EyYjAyZDFjOTE3Yjc4YmU1YSZ1aWQ9JnV1aWQ9OGE4MjU5MWIyOWJkZGMzYWJiNDIxMzFjMmRhNTlkYjMtNjcyN2UyNjQmdj0yJmFzPTAmZXM9MTc0MDQwODkzNA,,/HNGJMPP360.m3u8",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjYxMjU0JnV1aWQ9YTg2MTAyM2RkMDNhNDg4M2JhZTkwM2YzMGVmOGNjNGUmcz1kZGUyODZjMGIyZjk1ZDg3ZDU3YmEzMGQ1ZWQwOWE2YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzU0ODUzJnV1aWQ9YmExMGRjYmE0OGY4NDgwYTlmZTU1MTY4MjYzY2FmNjQmcz0zNDBhMDUyNDAwZGQ0NWE5N2Y2ZDIwNjk2NzUzMGNiNiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
         "http://223.159.9.168:8099/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0,0.47,1920x1080"
       ]
     },
@@ -6725,8 +6735,7 @@
       "urls": [
         "http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8",
         "http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjUwMTIwJnV1aWQ9OTMzZDA5MTEwNGE5NGJlNGEwOTczNjQ0ZWUyNjFhNDYmcz1jYWE3MTk2ZjQ0N2VkNDdiZjkyZDRiMDdjNzJjMGI1NyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
-        "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODI2ODQyMSZ1dWlkPTYyZWFhZTlkODYwYzQxYjI5YTNlNWQ0YTlkNTQ4MTdiJnM9ZWQ5N2E5MTFkYjk2YzViZWZlMmUxZDJhMDY2YTQwN2UmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA",
+        "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODM1NDgyMSZ1dWlkPThmMmJjOWQ0MWU0MzQ4MThiMjk4ODI5YTA4Mzg1MjQ2JnM9YzFmNmE4OWZlZWFiMWIyNTBlODhlMTcwMDRkNzQ1NTAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA",
         "http://223.159.9.168:8099/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0,0.41,1920x1080"
       ]
     },
@@ -6743,8 +6752,8 @@
       "region": "湖南频道",
       "urls": [
         "http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjY4NDA1JnV1aWQ9YWFlZjFlMDJkNDM3NGRiNThlMzY1ZTVlMzMzMWViYjgmcz1iMDY4NmE2YzBjODA2NGM1NjQzODE2ZmY2YzFjOTk4NyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzU0ODA0JnV1aWQ9OTkyMjE2OTRkYzY2NDY2MjlkMGQzMjEzODdhYzlkNTMmcz05Yjg1MTMwZWIyZGJhNjVhNGQyMWNiYTNmZGY3YTJjNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8"
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzU0ODA0JnV1aWQ9OTkyMjE2OTRkYzY2NDY2MjlkMGQzMjEzODdhYzlkNTMmcz05Yjg1MTMwZWIyZGJhNjVhNGQyMWNiYTNmZGY3YTJjNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjA0JnV1aWQ9YWUyNDNmYmQ2OWM3NDhkMDhiMTcyMThmZTM5MWZjZWQmcz01YmU2NzZhYjRhMTg3ZWI0NTQ0MzgyYmRjYzkwNGM5YyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8"
       ]
     },
     {
@@ -6752,7 +6761,6 @@
       "region": "湖南频道",
       "urls": [
         "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://8.138.7.223/so/tool/live/20261205082325_00023.m3u8",
         "http://223.159.9.168:8099/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0,0.38,1920x1080"
       ]
     },
@@ -6764,7 +6772,7 @@
         "http://175.155.106.72:89/live1/live1.m3u8?zsicd 72.会东新闻",
         "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxNzEyNjEmdXVpZD1lYzNhNDJhMTIyMzA0ZmViOWNhMTUyMGRkNzBhNmQ5OSZzPTY0OGZhNTA3MDE0MTFhOTNmOTNkYWE0NTYwOWM4ZWQ2JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8",
         "http://phonehw.qing.mgtv.com/nn_live/nn_x64/dWlwPTEwMy4zOS4yMjYuMTAwJnFpZD0mY2RuZXhfaWQ9aHdfcGhvbmUmcz0yODUxNGViMDMzMTQxNjdjYTNiMzYxNjlmNTRmOGYzMSZ1aWQ9JnV1aWQ9ZTRkODgyNGE1YzQ4ZjVkOGQ4MjRmMWRjYzdlOGRlMWUtNjcyN2UyNjQmdj0yJmFzPTAmZXM9MTc0MDQwMTU5Nw,,/HNDSJMPP360.m3u8",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODI2MTI2MiZ1dWlkPTRjMGE1MmIxYjZmZDQzNDFhMzViYTViYjBmMjc2ZDI2JnM9MzlmOGE1OGJlNjQ3N2RlZTQxOGFkOTBkNzMwYjYzN2QmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA"
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODM1NDg2MSZ1dWlkPWMzYzI5OTZkMmI2ODRmZDE4YzM0NmRiMzMyMTRkNGQ4JnM9NTk3NzUxNDlkZDhjZTliYzI2YTkxMDdlMTlmYTM1MDkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA"
       ]
     },
     {
@@ -6774,7 +6782,7 @@
         "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv",
         "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
         "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjYxMjMwJnV1aWQ9ZjExNTY5NjllM2NiNDE5MGFlNjc1NTJkOWQ5ZWJkNWUmcz1iODdkMThjMjM2NjM1ODU0ZDY5MGJjZDU5NWJiZWJlYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzU0ODI5JnV1aWQ9MWZhY2YxMzFiOWIzNDdhZmFiNDljMmU1YWZjZjY3NGYmcz0yNzJhOTU2MzQ1NTc1ZTk4ODgwYzVlMGRiNTg5Y2E5NSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA",
         "http://8.138.7.223/so/tool/live/20261205082325_00021.m3u8"
       ]
     },
@@ -6786,7 +6794,7 @@
         "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
         "https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSMPP360.m3u8",
         "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE3MTIxMiZ1dWlkPTY5ZTQwMGZjMDBiYjRiMjFhYmJlODk4YTY1NzllN2Q1JnM9MDAwZDg2MjllZjA3NmVlMjk0MTdhOTRhMTg1YmFiMmQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjY4NDEzJnV1aWQ9ZTFkNzJmZTRmZDE1NDBmNzllMzFiNWM0Mjc0ZDdhZjcmcz1hMzM0ZmM1ZDdiMDEwMDllZGNhMDU2NzE2NjA2NThjYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA"
+        "http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTgzNTQ4MTImdXVpZD0zMWQyMjhlOTViNjY0YjIyOGUwMDM5NTk0MzczYTkxYiZzPTg4Y2I3ZThjYzVkZDg0ZDlhMzhlOGQzZDdiMDQ4MGZlJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSMPP360.m3u8"
       ]
     },
     {
@@ -6820,6 +6828,7 @@
       "region": "湖南频道",
       "urls": [
         "https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSXWMPP360.m3u8",
+        "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODM1NDg2OSZ1dWlkPWNkN2M1ZjQzODhlZTRmOThhZjE2YTAzZWY2Yjk5NzZlJnM9OGE4ZGUwNmFjYzUxODRhY2RlMmY5YzI4OWQ4YTQ2NzYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA",
         "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8"
       ]
     },
@@ -6827,16 +6836,14 @@
       "name": "长沙新闻综合",
       "region": "湖南频道",
       "urls": [
-        "http://8.138.7.223/so/tool/live/20261205082325_00029.m3u8",
-        "http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTgyNjEyNzAmdXVpZD1lMjBkY2ZlMDc4Nzk0NWJlYTRlZjM1NTRmODQ1MTkxYyZzPTM1NmVhMjQyNzNmZmRiNjdhYjlmMWJiYWNhOTkwNzFjJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/CSXWMPP360.m3u8",
-        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjY4NDY5JnV1aWQ9NThiMWFmY2ZjMzdlNGI5MzliZTVkYmI4M2I4YjFiYWImcz01OTZkYTFjNGUyYmVlMzg3NDJkMDg5MDc4ZmQ1ZTYwMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA"
+        "http://8.138.7.223/so/tool/live/20261205082325_00029.m3u8"
       ]
     },
     {
       "name": "长沙新闻频道",
       "region": "湖南频道",
       "urls": [
-        "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODM1NDg2OSZ1dWlkPWNkN2M1ZjQzODhlZTRmOThhZjE2YTAzZWY2Yjk5NzZlJnM9OGE4ZGUwNmFjYzUxODRhY2RlMmY5YzI4OWQ4YTQ2NzYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8"
+        "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjcwJnV1aWQ9YTlkZWNjMTMwZjAwNGY1MWJiZjQyNWJhZDIxYmY5Njcmcz00OTNkYzVkMmI5NGRmZmEwZTYzYzg4MjU2OTFiOTI2OCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8"
       ]
     },
     {
@@ -6973,8 +6980,7 @@
       "urls": [
         "http://8.138.7.223/so/tool/live/20261108220615_00003.m3u8",
         "http://plzysm.cn:5140/%E7%94%98%E8%82%83%E6%9C%AC%E5%9C%B0/%E7%94%98%E8%82%83%E5%B0%91%E5%84%BF",
-        "https://live.gstv.com.cn/live/456r6be.m3u8",
-        "http://8.138.7.223/so/tool/live/20261205082215_00003.m3u8"
+        "https://live.gstv.com.cn/live/456r6be.m3u8"
       ]
     },
     {
@@ -7282,13 +7288,6 @@
       ]
     },
     {
-      "name": "电影_星爷",
-      "region": "电影",
-      "urls": [
-        "http://8.155.43.98:35455/huya/11342412"
-      ]
-    },
-    {
       "name": "电影_李连杰",
       "region": "电影",
       "urls": [
@@ -7330,14 +7329,16 @@
       "name": "电影_沈腾",
       "region": "电影",
       "urls": [
-        "https://lbds.us.ci/11601968"
+        "https://lbds.us.ci/11601968",
+        "http://8.155.43.98:35455/huya/11601968"
       ]
     },
     {
       "name": "电影_洪金宝",
       "region": "电影",
       "urls": [
-        "https://lbds.us.ci/11279251"
+        "https://lbds.us.ci/11279251",
+        "http://1.14.124.206:35455/huya/11279251"
       ]
     },
     {
@@ -7361,8 +7362,7 @@
       "region": "电影",
       "urls": [
         "https://live.iill.top/huya/11342414",
-        "https://lbds.us.ci/11342414",
-        "http://1.14.124.206:35455/huya/11342414"
+        "https://lbds.us.ci/11342414"
       ]
     },
     {
@@ -7431,8 +7431,7 @@
       "name": "电影_赛车",
       "region": "电影",
       "urls": [
-        "https://lbds.us.ci/11279247",
-        "http://8.155.43.98:35455/huya/11279247"
+        "https://lbds.us.ci/11279247"
       ]
     },
     {
@@ -7465,9 +7464,7 @@
       "urls": [
         "http://iptv12k.com:35461/live/8032022060101/452381/1260.m3u8",
         "http://iptv12k.com:35461/live/test167/12345/1260.m3u8",
-        "https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8",
-        "http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8",
-        "http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv"
+        "https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8"
       ]
     },
     {
@@ -7891,6 +7888,7 @@
       "name": "上海滩",
       "region": "电视剧",
       "urls": [
+        "http://vip1.lz-cdn1.com/20220516/5843_f2d3e2af/1200k/hls/mixed.m3u8",
         "http://alist.xicp.fun:35455/yy/1382745184",
         "https://live.metshop.top/yy/1382745184"
       ]
@@ -7915,7 +7913,6 @@
       "name": "伪装者",
       "region": "电视剧",
       "urls": [
-        "https://lunbo.ottiptv.cc/yy/1354936244",
         "http://alist.xicp.fun:35455/yy/1382851593",
         "https://lunbo.freetv.top/yy/1382851593"
       ]
@@ -7924,8 +7921,7 @@
       "name": "你是我的荣耀",
       "region": "电视剧",
       "urls": [
-        "http://live.ottiptv.cc/huya/11352920",
-        "https://lunbo.ottiptv.cc/yy/1354931488"
+        "http://live.ottiptv.cc/huya/11352920"
       ]
     },
     {
@@ -7936,6 +7932,13 @@
         "https://lbds.us.ci/23734246",
         "http://live.ottiptv.cc/huya/11342403",
         "https://live.metshop.top/huya/23734246"
+      ]
+    },
+    {
+      "name": "哈利波特全集",
+      "region": "电视剧",
+      "urls": [
+        "https://lunbo.ottiptv.cc/yy/1382745105"
       ]
     },
     {
@@ -7960,7 +7963,6 @@
       "name": "天道",
       "region": "电视剧",
       "urls": [
-        "https://lunbo.ottiptv.cc/yy/1382735574",
         "http://1.94.31.214:35455/yy/1382735574"
       ]
     },
@@ -7973,13 +7975,6 @@
         "http://alist.xicp.fun:35455/yy/1351814644",
         "https://live.metshop.top/yy/1351814644",
         "http://1.94.31.214:35455/yy/1351814644"
-      ]
-    },
-    {
-      "name": "宝莲灯前传",
-      "region": "电视剧",
-      "urls": [
-        "https://lunbo.ottiptv.cc/yy/1354931631"
       ]
     },
     {
@@ -8006,9 +8001,9 @@
       "urls": [
         "https://lbds.us.ci/29465848",
         "http://live.ottiptv.cc/huya/30080146",
-        "https://lunbo.ottiptv.cc/yy/1382749900",
         "http://2.itv.nctv.top:54321/yy/1382749900",
-        "http://www.xzbn.site:35455/yy/1382749900"
+        "http://www.xzbn.site:35455/yy/1382749900",
+        "http://alist.xicp.fun:35455/yy/1382749900"
       ]
     },
     {
@@ -8061,10 +8056,10 @@
       ]
     },
     {
-      "name": "我的前半生",
+      "name": "我的体育老师",
       "region": "电视剧",
       "urls": [
-        "https://lunbo.ottiptv.cc/yy/1382735564"
+        "https://lunbo.ottiptv.cc/yy/1382745169"
       ]
     },
     {
@@ -8087,25 +8082,11 @@
       ]
     },
     {
-      "name": "欢乐颂",
-      "region": "电视剧",
-      "urls": [
-        "https://lunbo.ottiptv.cc/yy/1382851577"
-      ]
-    },
-    {
       "name": "正阳门下",
       "region": "电视剧",
       "urls": [
         "http://alist.xicp.fun:35455/yy/1354931580",
         "https://live.metshop.top/yy/1354931580"
-      ]
-    },
-    {
-      "name": "武林外传",
-      "region": "电视剧",
-      "urls": [
-        "https://lunbo.ottiptv.cc/yy/1355652820"
       ]
     },
     {
@@ -8190,10 +8171,10 @@
       ]
     },
     {
-      "name": "苦乐村官",
+      "name": "西游记后传",
       "region": "电视剧",
       "urls": [
-        "https://lunbo.ottiptv.cc/yy/1382736864"
+        "https://mursor.ottiptv.cc/yy/1353392400"
       ]
     },
     {
@@ -8211,13 +8192,6 @@
         "https://live.iill.top/huya/23860039",
         "https://lbds.us.ci/29465857",
         "https://live.metshop.top/huya/29465857"
-      ]
-    },
-    {
-      "name": "陈情令",
-      "region": "电视剧",
-      "urls": [
-        "https://lunbo.ottiptv.cc/yy/1382745121"
       ]
     },
     {
@@ -8285,8 +8259,7 @@
       "region": "福建频道",
       "urls": [
         "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-        "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
-        "http://8.138.7.223/so/tool/live/20261205081917_00027.m3u8"
+        "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8"
       ]
     },
     {
@@ -8302,7 +8275,8 @@
       "urls": [
         "http://live.xmcdn.com/live/792/64.m3u8",
         "http://218.104.239.114:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://120.40.39.246:352/newlive/live/hls/18/live.m3u8"
       ]
     },
     {
@@ -8345,6 +8319,13 @@
       ]
     },
     {
+      "name": "中国味道第4季-美食纪录片",
+      "region": "纪录片",
+      "urls": [
+        "https://lunbo.ottiptv.cc/yy/1382736845"
+      ]
+    },
+    {
       "name": "动物星球",
       "region": "纪录片",
       "urls": [
@@ -8365,6 +8346,13 @@
       "urls": [
         "http://iptv12k.com:35461/live/8032022060101/452381/1231.m3u8",
         "http://iptv12k.com:35461/live/test167/12345/1231.m3u8"
+      ]
+    },
+    {
+      "name": "百家讲坛-红楼梦篇",
+      "region": "纪录片",
+      "urls": [
+        "https://mursor.ottiptv.cc/yy/1382741639"
       ]
     },
     {
@@ -8497,13 +8485,6 @@
       ]
     },
     {
-      "name": "相声小品",
-      "region": "综艺频道",
-      "urls": [
-        "http://120.238.84.45:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
-    },
-    {
       "name": "笑看风云",
       "region": "解说频道",
       "urls": [
@@ -8562,7 +8543,8 @@
       "region": "重庆频道",
       "urls": [
         "http://183.64.181.25:40023/rongchang01.m3u8",
-        "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd"
+        "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd",
+        "http://8.138.7.223/so/tool/live/20261108081654_00017.m3u8"
       ]
     },
     {
@@ -8592,6 +8574,13 @@
       "region": "陕西频道",
       "urls": [
         "http://139.155.176.95:1905/956909289"
+      ]
+    },
+    {
+      "name": "AMC音乐",
+      "region": "音乐频道",
+      "urls": [
+        "https://AMChls.wns.live/hls/stream.m3u8"
       ]
     },
     {
@@ -8642,8 +8631,7 @@
       "name": "黑龙江少儿",
       "region": "黑龙江频道",
       "urls": [
-        "http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://8.138.7.223/so/tool/live/20261205082215_00009.m3u8"
+        "http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
